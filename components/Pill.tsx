@@ -1,0 +1,1 @@
+export default function Pill({children}:{children:React.ReactNode}){return <span className='inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-teal-600/10 text-teal-300 ring-1 ring-teal-600/30'>{children}</span>}

@@ -1,0 +1,4 @@
+import Link from 'next/link'
+import Section from '@/components/Section'
+const posts=[{slug:'neobank-ux',title:'Designing a Neobank UX that Drives Activation',excerpt:'Discovery to KYC: patterns that reduce drop-off.',tag:'Fintech'},{slug:'hmi-adas-audit',title:'HMI/ADAS UX Audit: 2-Day Method We Use',excerpt:'Driver states & edge cases — pragmatic checklist.',tag:'Automotive'}]
+export default function Page(){return(<Section title="Insights" kicker="Blog"><div className="grid md:grid-cols-2 gap-6 not-prose">{posts.map(p=>(<Link key={p.slug} href={`/insights/${p.slug}`} className="card p-6 block hover:bg-slate-900/60 transition"><div className="text-xs text-teal-300 uppercase tracking-widest">{p.tag}</div><h3 className="text-white text-xl font-semibold mt-2">{p.title}</h3><p className="text-slate-300 mt-2">{p.excerpt}</p><div className="mt-3 text-teal-300">Read →</div></Link>))}</div></Section>)}
